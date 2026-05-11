@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" width="1100" height="720" font-family="Segoe UI, Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="1100" height="720" fill="#0f172a"/>
+
+  <!-- Title -->
+  <text x="550" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#f1f5f9" letter-spacing="1">DeepGuard AI — System Architecture</text>
+
+  <!-- ═══════════════════════════════════════════════
+       LAYER LABELS (left side)
+  ════════════════════════════════════════════════ -->
+  <text x="18" y="138" font-size="10" fill="#64748b" transform="rotate(-90,18,138)" text-anchor="middle">CLIENT</text>
+  <text x="18" y="295" font-size="10" fill="#64748b" transform="rotate(-90,18,295)" text-anchor="middle">BACKEND API</text>
+  <text x="18" y="470" font-size="10" fill="#64748b" transform="rotate(-90,18,470)" text-anchor="middle">SERVICES</text>
+  <text x="18" y="640" font-size="10" fill="#64748b" transform="rotate(-90,18,640)" text-anchor="middle">EXTERNAL</text>
+
+  <!-- Horizontal layer dividers -->
+  <line x1="40" y1="175" x2="1065" y2="175" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="40" y1="355" x2="1065" y2="355" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="40" y1="545" x2="1065" y2="545" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="6,4"/>
+
+  <!-- ═══════════════════════════════════════════════
+       LAYER 1 — CLIENT (React Frontend)
+  ════════════════════════════════════════════════ -->
+  <rect x="160" y="72" width="780" height="88" rx="14" fill="#1e293b" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="550" y="95" text-anchor="middle" font-size="11" fill="#818cf8" font-weight="700" letter-spacing="1">REACT 18 + TYPESCRIPT FRONTEND  (Vite · Port 3000)</text>
+
+  <!-- 3 frontend boxes -->
+  <rect x="185" y="104" width="200" height="44" rx="8" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+  <text x="285" y="122" text-anchor="middle" font-size="12" fill="#e0e7ff" font-weight="600">📁 Analyze File</text>
+  <text x="285" y="138" text-anchor="middle" font-size="10" fill="#a5b4fc">Upload.tsx</text>
+
+  <rect x="450" y="104" width="200" height="44" rx="8" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+  <text x="550" y="122" text-anchor="middle" font-size="12" fill="#e0e7ff" font-weight="600">🔍 Social Search</text>
+  <text x="550" y="138" text-anchor="middle" font-size="10" fill="#a5b4fc">SocialMediaSearch.tsx</text>
+
+  <rect x="715" y="104" width="200" height="44" rx="8" fill="#312e81" stroke="#6366f1" stroke-width="1"/>
+  <text x="815" y="122" text-anchor="middle" font-size="12" fill="#e0e7ff" font-weight="600">📊 Dashboard</text>
+  <text x="815" y="138" text-anchor="middle" font-size="10" fill="#a5b4fc">SocialMediaDashboard.tsx</text>
+
+  <!-- ═══════════════════════════════════════════════
+       ARROWS  Client → API
+  ════════════════════════════════════════════════ -->
+  <line x1="285" y1="160" x2="285" y2="196" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+  <line x1="550" y1="160" x2="550" y2="196" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+  <line x1="815" y1="160" x2="815" y2="196" stroke="#6366f1" stroke-width="1.5" marker-end="url(#arr-purple)"/>
+  <text x="390" y="172" font-size="9" fill="#6366f1" text-anchor="middle">HTTP / REST (Axios)</text>
+
+  <!-- ═══════════════════════════════════════════════
+       LAYER 2 — FASTAPI BACKEND
+  ════════════════════════════════════════════════ -->
+  <rect x="80" y="190" width="940" height="150" rx="14" fill="#1e293b" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="550" y="212" text-anchor="middle" font-size="11" fill="#38bdf8" font-weight="700" letter-spacing="1">FASTAPI BACKEND  (Uvicorn · Port 8000)</text>
+
+  <!-- API boxes -->
+  <rect x="105" y="220" width="175" height="44" rx="8" fill="#0c4a6e" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="192" y="238" text-anchor="middle" font-size="11" fill="#bae6fd" font-weight="600">/api/detect</text>
+  <text x="192" y="253" text-anchor="middle" font-size="9" fill="#7dd3fc">Image · Video</text>
+
+  <rect x="300" y="220" width="175" height="44" rx="8" fill="#0c4a6e" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="387" y="238" text-anchor="middle" font-size="11" fill="#bae6fd" font-weight="600">/api/social-media</text>
+  <text x="387" y="253" text-anchor="middle" font-size="9" fill="#7dd3fc">Search · Stats · Gallery</text>
+
+  <rect x="495" y="220" width="175" height="44" rx="8" fill="#0c4a6e" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="582" y="238" text-anchor="middle" font-size="11" fill="#bae6fd" font-weight="600">/api/upload</text>
+  <text x="582" y="253" text-anchor="middle" font-size="9" fill="#7dd3fc">File Storage</text>
+
+  <rect x="690" y="220" width="175" height="44" rx="8" fill="#0c4a6e" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="777" y="238" text-anchor="middle" font-size="11" fill="#bae6fd" font-weight="600">SQLAlchemy ORM</text>
+  <text x="777" y="253" text-anchor="middle" font-size="9" fill="#7dd3fc">Pydantic Schemas</text>
+
+  <!-- DB box inside backend layer -->
+  <rect x="875" y="220" width="125" height="44" rx="8" fill="#1a2744" stroke="#3b82f6" stroke-width="1.2"/>
+  <text x="937" y="238" text-anchor="middle" font-size="11" fill="#93c5fd" font-weight="600">🗄 SQLite DB</text>
+  <text x="937" y="253" text-anchor="middle" font-size="9" fill="#60a5fa">deepfake_detection.db</text>
+
+  <!-- CORS badge -->
+  <rect x="490" y="278" width="120" height="22" rx="6" fill="#0f3460" stroke="#0ea5e9" stroke-width="0.8"/>
+  <text x="550" y="293" text-anchor="middle" font-size="9" fill="#7dd3fc">CORS · JWT-ready</text>
+
+  <!-- ═══════════════════════════════════════════════
+       ARROWS  Backend → Services
+  ════════════════════════════════════════════════ -->
+  <line x1="280" y1="342" x2="220" y2="372" stroke="#0ea5e9" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  <line x1="400" y1="342" x2="560" y2="372" stroke="#0ea5e9" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+  <line x1="500" y1="342" x2="560" y2="372" stroke="#0ea5e9" stroke-width="1.5"/>
+  <line x1="750" y1="342" x2="860" y2="372" stroke="#0ea5e9" stroke-width="1.5" marker-end="url(#arr-blue)"/>
+
+  <!-- ═══════════════════════════════════════════════
+       LAYER 3 — SERVICES
+  ════════════════════════════════════════════════ -->
+
+  <!-- Image Detector -->
+  <rect x="60" y="368" width="290" height="162" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="205" y="390" text-anchor="middle" font-size="11" fill="#34d399" font-weight="700">🖼 IMAGE DETECTOR</text>
+  <rect x="76" y="398" width="258" height="28" rx="6" fill="#064e3b" stroke="#10b981" stroke-width="0.8"/>
+  <text x="205" y="417" text-anchor="middle" font-size="10" fill="#6ee7b7">EfficientNet-B4  (timm · PyTorch)</text>
+  <rect x="76" y="432" width="120" height="24" rx="5" fill="#052e16" stroke="#6ee7b7" stroke-width="0.7"/>
+  <text x="136" y="448" text-anchor="middle" font-size="9" fill="#86efac">ELA Analysis</text>
+  <rect x="204" y="432" width="130" height="24" rx="5" fill="#052e16" stroke="#6ee7b7" stroke-width="0.7"/>
+  <text x="269" y="448" text-anchor="middle" font-size="9" fill="#86efac">Noise Residual</text>
+  <rect x="76" y="462" width="120" height="24" rx="5" fill="#052e16" stroke="#6ee7b7" stroke-width="0.7"/>
+  <text x="136" y="478" text-anchor="middle" font-size="9" fill="#86efac">Color Inconsistency</text>
+  <rect x="204" y="462" width="130" height="24" rx="5" fill="#052e16" stroke="#6ee7b7" stroke-width="0.7"/>
+  <text x="269" y="478" text-anchor="middle" font-size="9" fill="#86efac">Multi-round ELA</text>
+  <rect x="76" y="493" width="258" height="24" rx="5" fill="#052e16" stroke="#6ee7b7" stroke-width="0.7"/>
+  <text x="205" y="509" text-anchor="middle" font-size="9" fill="#86efac">Threshold 0.35 · Risk: Critical / High / Medium / Low</text>
+
+  <!-- Video Detector -->
+  <rect x="380" y="368" width="280" height="162" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="520" y="390" text-anchor="middle" font-size="11" fill="#fbbf24" font-weight="700">🎬 VIDEO DETECTOR</text>
+  <rect x="396" y="398" width="248" height="28" rx="6" fill="#451a03" stroke="#f59e0b" stroke-width="0.8"/>
+  <text x="520" y="417" text-anchor="middle" font-size="10" fill="#fde68a">Frame Extraction (OpenCV)</text>
+  <rect x="396" y="432" width="115" height="24" rx="5" fill="#292524" stroke="#fcd34d" stroke-width="0.7"/>
+  <text x="453" y="448" text-anchor="middle" font-size="9" fill="#fef08a">Up to 20 frames</text>
+  <rect x="519" y="432" width="125" height="24" rx="5" fill="#292524" stroke="#fcd34d" stroke-width="0.7"/>
+  <text x="581" y="448" text-anchor="middle" font-size="9" fill="#fef08a">Per-frame detection</text>
+  <rect x="396" y="462" width="115" height="24" rx="5" fill="#292524" stroke="#fcd34d" stroke-width="0.7"/>
+  <text x="453" y="478" text-anchor="middle" font-size="9" fill="#fef08a">Temporal Consistency</text>
+  <rect x="519" y="462" width="125" height="24" rx="5" fill="#292524" stroke="#fcd34d" stroke-width="0.7"/>
+  <text x="581" y="478" text-anchor="middle" font-size="9" fill="#fef08a">Median + P90 blend</text>
+  <rect x="396" y="493" width="248" height="24" rx="5" fill="#292524" stroke="#fcd34d" stroke-width="0.7"/>
+  <text x="520" y="509" text-anchor="middle" font-size="9" fill="#fef08a">Suspicious frame % · Ensemble score</text>
+
+  <!-- Playwright Scraper -->
+  <rect x="690" y="368" width="285" height="162" rx="14" fill="#1e293b" stroke="#ec4899" stroke-width="1.5"/>
+  <text x="832" y="390" text-anchor="middle" font-size="11" fill="#f472b6" font-weight="700">🌐 PLAYWRIGHT SCRAPER</text>
+  <rect x="706" y="398" width="253" height="28" rx="6" fill="#500724" stroke="#ec4899" stroke-width="0.8"/>
+  <text x="832" y="417" text-anchor="middle" font-size="10" fill="#fbcfe8">Headless Chromium · async/await</text>
+  <rect x="706" y="432" width="115" height="24" rx="5" fill="#2d1b2e" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="763" y="448" text-anchor="middle" font-size="9" fill="#fce7f3">URL deduplication</text>
+  <rect x="829" y="432" width="130" height="24" rx="5" fill="#2d1b2e" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="894" y="448" text-anchor="middle" font-size="9" fill="#fce7f3">Network interception</text>
+  <rect x="706" y="462" width="115" height="24" rx="5" fill="#2d1b2e" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="763" y="478" text-anchor="middle" font-size="9" fill="#fce7f3">Lazy-scroll trigger</text>
+  <rect x="829" y="462" width="130" height="24" rx="5" fill="#2d1b2e" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="894" y="478" text-anchor="middle" font-size="9" fill="#fce7f3">File download + cache</text>
+  <rect x="706" y="493" width="253" height="24" rx="5" fill="#2d1b2e" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="832" y="509" text-anchor="middle" font-size="9" fill="#fce7f3">ThreadPoolExecutor · asyncio isolation</text>
+
+  <!-- ═══════════════════════════════════════════════
+       ARROWS  Services → External
+  ════════════════════════════════════════════════ -->
+  <line x1="205" y1="530" x2="205" y2="565" stroke="#10b981" stroke-width="1.5" marker-end="url(#arr-green)"/>
+  <line x1="520" y1="530" x2="520" y2="565" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arr-amber)"/>
+  <line x1="832" y1="530" x2="832" y2="565" stroke="#ec4899" stroke-width="1.5" marker-end="url(#arr-pink)"/>
+
+  <!-- ═══════════════════════════════════════════════
+       LAYER 4 — EXTERNAL / DATA SOURCES
+  ════════════════════════════════════════════════ -->
+
+  <!-- ML Model box -->
+  <rect x="60" y="562" width="290" height="72" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.2"/>
+  <text x="205" y="584" text-anchor="middle" font-size="11" fill="#34d399" font-weight="700">🤖 ML Model</text>
+  <text x="205" y="601" text-anchor="middle" font-size="10" fill="#6ee7b7">EfficientNet-B4 (pretrained ImageNet)</text>
+  <text x="205" y="617" text-anchor="middle" font-size="9" fill="#4ade80">timm · PyTorch · CPU/CUDA</text>
+
+  <!-- Video Input box -->
+  <rect x="380" y="562" width="124" height="72" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="442" y="584" text-anchor="middle" font-size="11" fill="#fbbf24" font-weight="700">📂 Local Upload</text>
+  <text x="442" y="601" text-anchor="middle" font-size="10" fill="#fde68a">Image / Video</text>
+  <text x="442" y="617" text-anchor="middle" font-size="9" fill="#fef9c3">FastAPI UploadFile</text>
+
+  <!-- platforms box -->
+  <rect x="520" y="562" width="155" height="72" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="597" y="584" text-anchor="middle" font-size="11" fill="#fbbf24" font-weight="700">🔎 Frame Pipeline</text>
+  <text x="597" y="601" text-anchor="middle" font-size="10" fill="#fde68a">opencv-python</text>
+  <text x="597" y="617" text-anchor="middle" font-size="9" fill="#fef9c3">Temp file → detect → delete</text>
+
+  <!-- Platforms for scraper -->
+  <rect x="695" y="562" width="280" height="72" rx="12" fill="#1e293b" stroke="#ec4899" stroke-width="1.2"/>
+  <text x="835" y="583" text-anchor="middle" font-size="11" fill="#f472b6" font-weight="700">📡 Media Platforms</text>
+
+  <!-- Platform chips -->
+  <rect x="706" y="591" width="70" height="20" rx="5" fill="#500724" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="741" y="605" text-anchor="middle" font-size="9" fill="#fce7f3">📷 Unsplash</text>
+
+  <rect x="784" y="591" width="55" height="20" rx="5" fill="#500724" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="811" y="605" text-anchor="middle" font-size="9" fill="#fce7f3">🎞 Pexels</text>
+
+  <rect x="847" y="591" width="60" height="20" rx="5" fill="#500724" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="877" y="605" text-anchor="middle" font-size="9" fill="#fce7f3">🖼 Pixabay</text>
+
+  <rect x="706" y="615" width="85" height="20" rx="5" fill="#500724" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="748" y="629" text-anchor="middle" font-size="9" fill="#fce7f3">▶️ Dailymotion</text>
+
+  <rect x="799" y="615" width="70" height="20" rx="5" fill="#500724" stroke="#f9a8d4" stroke-width="0.7"/>
+  <text x="834" y="629" text-anchor="middle" font-size="9" fill="#fce7f3">🎥 Rumble</text>
+
+  <!-- ═══════════════════════════════════════════════
+       LEGEND
+  ════════════════════════════════════════════════ -->
+  <rect x="60" y="652" width="980" height="52" rx="10" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="90" y="673" font-size="10" fill="#64748b" font-weight="600">LEGEND:</text>
+  <rect x="150" y="660" width="12" height="12" rx="3" fill="#6366f1"/><text x="168" y="671" font-size="10" fill="#94a3b8">Frontend (React)</text>
+  <rect x="295" y="660" width="12" height="12" rx="3" fill="#0ea5e9"/><text x="313" y="671" font-size="10" fill="#94a3b8">Backend (FastAPI)</text>
+  <rect x="445" y="660" width="12" height="12" rx="3" fill="#10b981"/><text x="463" y="671" font-size="10" fill="#94a3b8">Image Detection</text>
+  <rect x="580" y="660" width="12" height="12" rx="3" fill="#f59e0b"/><text x="598" y="671" font-size="10" fill="#94a3b8">Video Detection</text>
+  <rect x="710" y="660" width="12" height="12" rx="3" fill="#ec4899"/><text x="728" y="671" font-size="10" fill="#94a3b8">Web Scraper</text>
+  <rect x="820" y="660" width="12" height="12" rx="3" fill="#3b82f6"/><text x="838" y="671" font-size="10" fill="#94a3b8">Database</text>
+
+  <text x="550" y="693" text-anchor="middle" font-size="9" fill="#475569">All communication over HTTP/REST · SQLite via SQLAlchemy ORM · No external authentication required</text>
+
+  <!-- ═══════════════════════════════════════════════
+       ARROW MARKERS
+  ════════════════════════════════════════════════ -->
+  <defs>
+    <marker id="arr-purple" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#6366f1"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#0ea5e9"/>
+    </marker>
+    <marker id="arr-green" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#10b981"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#f59e0b"/>
+    </marker>
+    <marker id="arr-pink" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L8,3 z" fill="#ec4899"/>
+    </marker>
+  </defs>
+
+</svg>
